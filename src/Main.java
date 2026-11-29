@@ -12,12 +12,11 @@ public class Main {
         out.println("Enter num2 :");
         int num2 = input.nextInt();
 
-        System.out.println("num1 + num2 = " + (num1 + num2));
-        System.out.println("num1 - num2 = " + (num1 - num2));
-        System.out.println("num1 * num2 = " + (num1 * num2));
-        System.out.println("num1 / num2 = " + (num1 / num2));
-        System.out.println("num1 % num2 = " + (num1 % num2));
-
+        System.out.println(num1 + " + " + num2  + " = " + (num1 + num2));
+        System.out.println(num1 + " - " + num2  + " = " + (num1 - num2));
+        System.out.println(num1 + " * " + num2  + " = " + (num1 * num2));
+        System.out.println(num1 + " / " + num2  + " = " + (num1 / num2));
+        System.out.println(num1 + " % " + num2  + " = " + (num1 + num2));
 
         // 2. Write a Java program that takes a number as input and prints its multiplication table up to
         //10.
