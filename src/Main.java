@@ -245,6 +245,5 @@ public class Main {
                 }
             }
             System.out.println("The character 'a' appears " + aCount + " times");
-
         }
     }
